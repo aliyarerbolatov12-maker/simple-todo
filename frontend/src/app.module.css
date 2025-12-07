@@ -1,0 +1,132 @@
+.app {
+  padding: 40px 30px 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  flex: 1;
+  transition: background 0.15s;
+}
+
+.container_done {
+  background-color: #dedcdc;
+}
+
+.task_list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create_task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create_task_input,
+.create_task_btn {
+  height: 45px;
+  padding: 0 14px;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 1.1rem;
+}
+
+.create_task_input {
+  flex: 1;
+  text-overflow: ellipsis;
+}
+
+.create_task_input:focus {
+  border: 2px solid #4caf50;
+}
+
+.create_task_btn {
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.create_task_btn:hover {
+  background-color: #45a049;
+}
+
+.task_container {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.task_item {
+  flex: 1;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  height: 45px;
+}
+
+.task_delete_btn {
+  background-color: #f44336;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 45px;
+  height: 45px;
+  position: relative;
+}
+
+.task_delete_btn::after {
+  content: "✖";
+  color: white;
+  font-size: 1rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.task_delete_btn:hover {
+  background-color: #e53935;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 20px 15px 0;
+  }
+
+  .create_task {
+    gap: 8px;
+  }
+
+  .create_task_input {
+    font-size: 1rem;
+  }
+
+  .task_item {
+    font-size: 1rem;
+    padding: 8px 10px;
+  }
+
+  .task_delete_btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .task_delete_btn::after {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"],
+
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+
+    "skipLibCheck": true,
+
+    "baseUrl": "./src",
+   "paths": {
+      "@common/*": ["common/*"],
+      "@generated/*": ["generated/*"],
+      "@modules/*": ["modules/*"],
+      "@schemas/*": ["schemas/*"]
+    }
+  },
+  "include": ["src"],
+}
